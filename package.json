@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "shadcn-ui": "^0.9.5",
+    "tailwindcss": "^4.2.1"
+  }
+}
